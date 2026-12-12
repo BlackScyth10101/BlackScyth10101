@@ -2,7 +2,7 @@
   <img src="assets/banner.png" alt="Hasin Anzum Inan — systems and full-stack developer" width="100%" />
 </div>
 
-### Hey, I'm Hasin 👋
+### Hey, I'm Inan 👋
 
 I'm a CS student at **North South University** who likes the part of software where **systems meet product** — scheduling, concurrency, APIs, and interfaces that make hard workflows feel simple.
 
