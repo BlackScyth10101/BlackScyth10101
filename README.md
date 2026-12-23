@@ -126,8 +126,8 @@ inan@blackscyth:~$ systemctl status builder
 
 <p align="center">
   <a href="mailto:inanhasinanzum@gmail.com"><img src="https://img.shields.io/badge/EMAIL-inanhasinanzum%40gmail.com-22D3EE?style=for-the-badge&logo=gmail&logoColor=05070B&labelColor=0B1220" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/hasin-anzum-inan-2a1143213/"><img src="https://img.shields.io/badge/LINKEDIN-Hasin%20Anzum%20Inan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0B1220" alt="LinkedIn" /></a>
   <a href="https://github.com/BlackScyth10101"><img src="https://img.shields.io/badge/GITHUB-BlackScyth10101-34D399?style=for-the-badge&logo=github&logoColor=05070B&labelColor=0B1220" alt="GitHub" /></a>
-  <!-- LinkedIn badge: add once profile URL is confirmed -->
 </p>
 
 <div align="center">
